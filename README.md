@@ -10,10 +10,10 @@ Testing aplikasi RealBugz untuk memastikan kualitas fitur dan menemukan bug.
 - Basic Security Testing
 
 ## 🔗 Test Case
-https://docs.google.com/spreadsheets/xxxx
+https://docs.google.com/spreadsheets/d/1_6I3XmSB9nqCsxfxcC6y93Mk0ahxLeg57ewljcRGtzk/edit?usp=sharing
 
 ## 🐞 Bug Tracking
-https://trello.com/xxxx
+https://trello.com/b/u03OOKT4/testing-board-realbugz-form
 
 ## 🤖 Automation
 Menggunakan Playwright untuk automation testing.
