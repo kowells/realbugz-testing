@@ -199,50 +199,6 @@ test.describe('Task Form - Negative Test', () => {
     });
 
 
-    // test('❌ Invalid DOB - future date', async ({ page }) => {
-    //     const form = new TaskFormPage(page);
-
-    //     const futureDate = '2100-01-01';
-
-    //     await form.goto();
-    //     await form.fillBasicForm({
-    //         ...validFormData,
-    //         dob: futureDate
-    //     });
-
-    //     await form.uploadPassport('tests/fixtures/sample.pdf');
-    //     await form.agreeTerms();
-    //     await form.submit();
-
-    //     const message = await page
-    //         .locator('#dob')
-    //         .evaluate((el: HTMLInputElement) => el.validationMessage);
-
-    //     expect(message.length).toBeGreaterThan(0);
-    // });
-
-    // test('❌ Invalid DOB - too young', async ({ page }) => {
-    //     const form = new TaskFormPage(page);
-
-    //     const tooYoungDate = '2020-01-01'; // adjust sesuai rule minimal umur
-
-    //     await form.goto();
-    //     await form.fillBasicForm({
-    //         ...validFormData,
-    //         dob: tooYoungDate
-    //     });
-
-    //     await form.uploadPassport('tests/fixtures/sample.pdf');
-    //     await form.agreeTerms();
-    //     await form.submit();
-
-    //     const message = await page
-    //         .locator('#dob')
-    //         .evaluate((el: HTMLInputElement) => el.validationMessage);
-
-    //     expect(message.length).toBeGreaterThan(0);
-    // });
-
 });
 
 

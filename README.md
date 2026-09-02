@@ -5,7 +5,6 @@ Testing aplikasi RealBugz untuk memastikan kualitas fitur dan menemukan bug.
 
 ## 🧪 Testing Scope
 - Functional Testing
-- API Testing
 - Regression Testing
 - Basic Security Testing
 
